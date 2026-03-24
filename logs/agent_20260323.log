@@ -1,0 +1,874 @@
+2026-03-23 17:55:43,862 - agent - ERROR - file_handler.py:32 - [listdir_with_allowed_type]data不是文件夹
+2026-03-23 17:57:10,800 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载失败：'PyPDFLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'PyPDFLoader' object is not iterable
+2026-03-23 17:57:10,801 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:57:10,801 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:57:10,802 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:57:10,802 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:57:10,803 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:59:11,490 - agent - INFO - vector_store.py:61 - ('D:\\User\\Desktop\\agent_learning\\agent_project\\data\\扫地机器人100问.pdf', 'D:\\User\\Desktop\\agent_learning\\agent_project\\data\\扫地机器人100问2.txt', 'D:\\User\\Desktop\\agent_learning\\agent_project\\data\\扫拖一体机器人100问.txt', 'D:\\User\\Desktop\\agent_learning\\agent_project\\data\\故障排除.txt', 'D:\\User\\Desktop\\agent_learning\\agent_project\\data\\维护保养.txt', 'D:\\User\\Desktop\\agent_learning\\agent_project\\data\\选购指南.txt')
+2026-03-23 17:59:11,491 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载失败：'PyPDFLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'PyPDFLoader' object is not iterable
+2026-03-23 17:59:11,492 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:59:11,492 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:59:11,493 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:59:11,493 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 17:59:11,495 - agent - ERROR - vector_store.py:85 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 73, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:00:50,905 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.pdf.PyPDFLoader object at 0x00000206F2F97770>
+2026-03-23 18:00:50,906 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载失败：'PyPDFLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'PyPDFLoader' object is not iterable
+2026-03-23 18:00:50,906 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.text.TextLoader object at 0x00000206F2F97A10>
+2026-03-23 18:00:50,907 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:00:50,907 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.text.TextLoader object at 0x00000206F2F89F90>
+2026-03-23 18:00:50,907 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:00:50,908 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.text.TextLoader object at 0x00000206F2F8A0D0>
+2026-03-23 18:00:50,908 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:00:50,908 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.text.TextLoader object at 0x00000206F2FECB00>
+2026-03-23 18:00:50,908 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:00:50,911 - agent - INFO - vector_store.py:69 - ----<langchain_community.document_loaders.text.TextLoader object at 0x00000206F2FECC30>
+2026-03-23 18:00:50,911 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：'TextLoader' object is not iterable
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 74, in load_document
+    split_document: list[Document] = self.spliter.split_documents(documents)
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_text_splitters\base.py", line 141, in split_documents
+    for doc in documents:
+               ^^^^^^^^^
+TypeError: 'TextLoader' object is not iterable
+2026-03-23 18:01:51,896 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xfe in position 35: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 54, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf
+2026-03-23 18:01:51,999 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:01:52,005 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:01:52,011 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:01:52,014 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:01:52,019 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:03:15,631 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc7 in position 12: invalid continuation byte
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 54, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath, encoding='utf-8').load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf
+2026-03-23 18:03:15,709 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:03:15,714 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:03:15,718 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:03:15,722 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:03:15,726 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：Stream has ended unexpectedly
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 42, in pdf_loader
+    return PyPDFLoader(filepath, password=password).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 384, in lazy_parse
+    pdf_reader = pypdf.PdfReader(pdf_file_obj, password=self.password)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 149, in __init__
+    self._initialize_stream(stream)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 171, in _initialize_stream
+    self.read(stream)
+    ~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 644, in read
+    self._find_eof_marker(stream)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_reader.py", line 750, in _find_eof_marker
+    line = read_previous_line(stream)
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\pypdf\_utils.py", line 330, in read_previous_line
+    raise PdfStreamError(STREAM_TRUNCATED_PREMATURELY)
+pypdf.errors.PdfStreamError: Stream has ended unexpectedly
+2026-03-23 18:04:04,098 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf加载成功
+2026-03-23 18:04:04,099 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt
+2026-03-23 18:04:04,100 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt
+2026-03-23 18:04:04,101 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt
+2026-03-23 18:04:04,104 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 4: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt
+2026-03-23 18:04:04,105 - agent - ERROR - vector_store.py:86 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载失败：Error loading D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt
+Traceback (most recent call last):
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 2: illegal multibyte sequence
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 68, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\User\Desktop\agent_learning\agent_project\rag\vector_store.py", line 52, in get_file_documents
+    return txt_loader(read_path)
+  File "D:\User\Desktop\agent_learning\agent_project\utils\file_handler.py", line 46, in txt_loader
+    return TextLoader(filepath).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\anaconda3\envs\agent_l\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt
+2026-03-23 18:04:32,276 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf已经存在知识库，跳过
+2026-03-23 18:04:33,432 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt加载成功
+2026-03-23 18:04:34,693 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt加载成功
+2026-03-23 18:04:37,009 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt加载成功
+2026-03-23 18:04:38,482 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt加载成功
+2026-03-23 18:04:39,581 - agent - INFO - vector_store.py:83 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt加载成功
+2026-03-23 18:05:55,597 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问.pdf已经存在知识库，跳过
+2026-03-23 18:05:55,597 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫地机器人100问2.txt已经存在知识库，跳过
+2026-03-23 18:05:55,597 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\扫拖一体机器人100问.txt已经存在知识库，跳过
+2026-03-23 18:05:55,598 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\故障排除.txt已经存在知识库，跳过
+2026-03-23 18:05:55,598 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\维护保养.txt已经存在知识库，跳过
+2026-03-23 18:05:55,598 - agent - INFO - vector_store.py:65 - [load_document]D:\User\Desktop\agent_learning\agent_project\data\选购指南.txt已经存在知识库，跳过
+2026-03-23 20:49:30,052 - agent - WARNING - agent_tools.py:68 - 未能检索到1001，在2025-13的使用记录
+2026-03-23 22:31:13,497 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:38:35,820 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:38:35,821 - agent - INFO - react_agent.py:30 - {'log_before_model.before_model': None}
+2026-03-23 22:43:43,751 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:43:43,752 - agent - INFO - react_agent.py:30 - {'log_before_model.before_model': None}
+2026-03-23 22:44:30,892 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:44:30,892 - agent - INFO - react_agent.py:30 - 输出{'log_before_model.before_model': None}
+2026-03-23 22:53:47,479 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:54:17,451 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:55:02,597 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:55:02,597 - agent - DEBUG - middleware.py:29 - [log_before_model] HumanMessage | 扫地机器人在我所在的地区下如何保养
+2026-03-23 22:57:04,353 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:57:04,353 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 扫地机器人在我所在的地区下如何保养
+2026-03-23 22:59:10,949 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 22:59:10,949 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 扫地机器人在我所在的地区下如何保养
+2026-03-23 22:59:16,930 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 22:59:16,930 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 22:59:16,931 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 22:59:16,931 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 22:59:16,931 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 天长
+2026-03-23 22:59:21,088 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 22:59:21,088 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '天长'}
+2026-03-23 22:59:21,089 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 22:59:21,090 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 22:59:21,090 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市天长天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 22:59:27,183 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 22:59:27,184 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人在晴天湿度50%环境下的保养方法'}
+2026-03-23 22:59:39,358 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 22:59:39,359 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 22:59:39,359 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 参考资料中未提及扫地机器人在晴天湿度50%环境下的具体保养方法。
+2026-03-23 22:59:45,012 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 22:59:45,012 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-03-23 22:59:48,799 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 22:59:48,799 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 22:59:48,800 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 扫地机器人日常保养维护方法包括：定期清理尘盒和滤网，避免灰尘堆积影响吸力；检查并清理滚刷和边刷上的缠绕物，如毛发或线头；擦拭传感器和充电触点，确保正常工作；定期检查轮子是否被异物卡住；根据使用频率，每1-3个月更换一次滤网；长时间不使用时应断电并存放于干燥处。
+2026-03-23 23:04:17,521 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:04:17,521 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 扫地机器人在我所在的地区下如何保养
+2026-03-23 23:04:24,793 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 23:04:24,793 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:04:24,794 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 23:04:24,794 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:04:24,794 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 合肥
+2026-03-23 23:04:27,724 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 23:04:27,724 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '合肥'}
+2026-03-23 23:04:27,725 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 23:04:27,725 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:04:27,725 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 23:04:36,907 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:04:36,907 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人在湿度50%、晴天、空气质量优的环境下如何保养'}
+2026-03-23 23:04:38,870 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:04:38,871 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:04:38,871 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 参考资料中未提及扫地机器人在湿度50%、晴天、空气质量优环境下的具体保养方法。
+2026-03-23 23:06:23,092 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:06:23,092 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 生成我的使用报告
+2026-03-23 23:06:24,902 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fill_context_for_report
+2026-03-23 23:06:24,902 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:06:24,903 - agent - INFO - middleware.py:18 - [tool monitor]工具：fill_context_for_report调用成功
+2026-03-23 23:06:24,903 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:06:24,903 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | fill_context_for_report已调用
+2026-03-23 23:06:26,613 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_id
+2026-03-23 23:06:26,614 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:06:26,614 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_id调用成功
+2026-03-23 23:06:26,614 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:06:26,614 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 1009
+2026-03-23 23:06:28,631 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_current_month
+2026-03-23 23:06:28,632 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:06:28,632 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_current_month调用成功
+2026-03-23 23:06:28,633 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:06:28,633 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 2025-01
+2026-03-23 23:06:32,317 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fetch_external_data
+2026-03-23 23:06:32,317 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'user_id': '1009', 'month': '2025-01'}
+2026-03-23 23:06:32,318 - agent - INFO - middleware.py:18 - [tool monitor]工具：fetch_external_data调用成功
+2026-03-23 23:06:32,319 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:06:32,319 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | {"特征": "80㎡两居 | 养宠 | 仿实木", "效率": "宠物毛发清理:85%\\n自动回充成功率:92%", "耗材": "胶刷缠绕:中度\\n滤网更换:剩余30天", "对比": "养宠家庭中清洁效率处于中等水平"}
+2026-03-23 23:06:36,140 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:06:36,141 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '养宠家庭扫地机器人使用建议'}
+2026-03-23 23:06:40,224 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:06:40,224 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有11条信息
+2026-03-23 23:06:40,225 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 养宠家庭使用扫地机器人时，应选择具备强吸力、防缠绕滚刷和高效过滤系统（如HEPA滤网）的机型，以有效清理宠物毛发并防止过敏原扩散；定期清理尘盒、滚刷和滤网，避免毛发堆积影响性能；设置虚拟墙或禁区，防止机器人误入宠物进食区或打翻水碗；部分高端机型支持自动集尘和自动洗拖布功能，可减少人工维护频率。
+2026-03-23 23:08:21,928 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:08:21,929 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 生成我的使用报告
+2026-03-23 23:08:26,243 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_id
+2026-03-23 23:08:26,243 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:08:26,244 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_id调用成功
+2026-03-23 23:08:26,245 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:08:26,245 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 1009
+2026-03-23 23:08:27,533 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_current_month
+2026-03-23 23:08:27,533 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:08:27,534 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_current_month调用成功
+2026-03-23 23:08:27,534 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:08:27,534 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 2025-06
+2026-03-23 23:08:28,864 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fill_context_for_report
+2026-03-23 23:08:28,864 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:08:28,864 - agent - INFO - middleware.py:18 - [tool monitor]工具：fill_context_for_report调用成功
+2026-03-23 23:08:28,865 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:08:28,865 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | fill_context_for_report已调用
+2026-03-23 23:08:28,865 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:08:33,896 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fetch_external_data
+2026-03-23 23:08:33,896 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'user_id': '1009', 'month': '2025-06'}
+2026-03-23 23:08:33,897 - agent - INFO - middleware.py:18 - [tool monitor]工具：fetch_external_data调用成功
+2026-03-23 23:08:33,897 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:08:33,898 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | {"特征": "80㎡两居 | 养宠 | 仿实木", "效率": "宠物毛发清理:85%\\n自动回充成功率:92%", "耗材": "胶刷缠绕:中度\\n滤网更换:剩余30天", "对比": "养宠家庭中清洁效率处于中等水平"}
+2026-03-23 23:08:33,898 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:08:35,606 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:08:35,606 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '养宠家庭扫地机器人使用建议和保养方法'}
+2026-03-23 23:08:39,551 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:08:39,552 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有11条信息
+2026-03-23 23:08:39,552 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 养宠家庭使用扫地机器人时，应选择吸力强、带防缠绕设计和HEPA滤网的机型，以有效清理宠物毛发并减少过敏原。日常使用中需及时清理滚刷和边刷上的毛发，定期清洗或更换滤网，清空尘盒，并检查传感器是否被毛发遮挡。建议每周至少维护一次，确保机器正常运行和清洁效果。
+2026-03-23 23:08:39,552 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:16:52,730 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:16:52,730 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 扫地机器人如何保养
+2026-03-23 23:16:54,881 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:16:54,881 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人保养方法'}
+2026-03-23 23:16:57,936 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:16:57,937 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:16:57,938 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 定期清理尘盒、滤网和滚刷，检查并清除边刷及传感器上的缠绕物，保持充电触点清洁，避免在潮湿环境中使用，并按照说明书建议更换易损件。
+2026-03-23 23:17:45,101 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:17:45,101 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我的个人信息都有哪些
+2026-03-23 23:17:46,197 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_id
+2026-03-23 23:17:46,198 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:17:46,199 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_id调用成功
+2026-03-23 23:17:46,200 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:17:46,200 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 1009
+2026-03-23 23:17:52,550 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_current_month
+2026-03-23 23:17:52,550 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:17:52,550 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_current_month调用成功
+2026-03-23 23:17:52,551 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:17:52,551 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 2025-09
+2026-03-23 23:17:53,584 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fill_context_for_report
+2026-03-23 23:17:53,584 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:17:53,585 - agent - INFO - middleware.py:18 - [tool monitor]工具：fill_context_for_report调用成功
+2026-03-23 23:17:53,586 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:17:53,586 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | fill_context_for_report已调用
+2026-03-23 23:17:53,587 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:17:57,368 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：fetch_external_data
+2026-03-23 23:17:57,368 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'user_id': '1009', 'month': '2025-09'}
+2026-03-23 23:17:57,370 - agent - INFO - middleware.py:18 - [tool monitor]工具：fetch_external_data调用成功
+2026-03-23 23:17:57,370 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:17:57,371 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | {"特征": "80㎡两居 | 养宠 | 仿实木", "效率": "宠物毛发清理:86%\\n自动回充成功率:92%", "耗材": "胶刷缠绕:中度\\n滤网更换:剩余30天", "对比": "养宠家庭中清洁效率回升至中等水平"}
+2026-03-23 23:17:57,371 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:18:01,267 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:18:01,267 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '养宠家庭扫地机器人使用建议'}
+2026-03-23 23:18:04,670 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:18:04,671 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有11条信息
+2026-03-23 23:18:04,671 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 养宠家庭应选择具有强吸力、防缠绕滚刷和大尘盒容量的扫地机器人，优先考虑具备自动集尘或自动清洗基站功能的型号，以减少清理频率；同时需定期维护滚刷和滤网，防止宠物毛发堵塞。
+2026-03-23 23:18:04,672 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:18:06,110 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:18:06,110 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '仿实木地板清洁注意事项'}
+2026-03-23 23:18:09,540 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:18:09,541 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有13条信息
+2026-03-23 23:18:09,541 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 仿实木地板清洁时应避免使用过多水分，不可用湿拖把直接拖洗；建议使用拧干的软布或专用地板清洁剂擦拭；避免使用强酸、强碱或腐蚀性清洁剂；定期清扫灰尘和杂物，防止砂砾刮伤表面；清洁后保持室内通风，确保地板迅速干燥。
+2026-03-23 23:18:09,542 - agent - INFO - middleware.py:37 - report更改为True
+2026-03-23 23:19:09,130 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:19:09,130 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我的地区应该如何保养扫地机器人呢
+2026-03-23 23:19:17,014 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 23:19:17,014 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:19:17,014 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 23:19:17,016 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:19:17,016 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 杭州
+2026-03-23 23:19:21,290 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 23:19:21,290 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '杭州'}
+2026-03-23 23:19:21,291 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 23:19:21,292 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:19:21,292 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 23:19:29,229 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:19:29,229 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '高湿度地区扫地机器人保养方法'}
+2026-03-23 23:19:32,383 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:19:32,384 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:19:32,384 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 在高湿度地区使用扫地机器人时，应定期清理尘盒和滤网，保持机器内部干燥；避免长时间放置于潮湿地面，建议使用后及时充电并存放于通风处；必要时可使用防潮垫或除湿设备降低环境湿度，以防电机和电路受潮损坏。
+2026-03-23 23:20:50,256 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:20:50,256 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我的城市的天气下应该如何保养扫地机器人
+2026-03-23 23:21:00,861 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 23:21:00,862 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:21:00,862 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 23:21:01,165 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:21:01,166 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 合肥
+2026-03-23 23:21:08,237 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 23:21:08,238 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '合肥'}
+2026-03-23 23:21:08,238 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 23:21:13,175 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:21:13,175 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市合肥天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 23:21:24,688 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:21:24,689 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '晴天中等湿度环境下扫地机器人保养方法'}
+2026-03-23 23:21:26,811 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:21:29,941 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:21:29,941 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 参考资料中未提及晴天中等湿度环境下扫地机器人的具体保养方法。
+2026-03-23 23:21:36,769 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:21:36,769 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-03-23 23:21:39,214 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:21:45,765 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:21:45,765 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 定期清理尘盒、滚刷和边刷，避免毛发缠绕；检查并清洁传感器和充电触点；及时更换滤网；确保机器底部无异物卡住；长期不用时应断电存放。
+2026-03-23 23:22:57,627 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:22:57,628 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我的城市的天气下应该如何保养扫地机器人
+2026-03-23 23:23:02,892 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 23:23:02,892 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:23:02,892 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 23:23:03,049 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:23:03,050 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 天长
+2026-03-23 23:23:08,042 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 23:23:08,042 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '天长'}
+2026-03-23 23:23:08,043 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 23:23:10,529 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:23:10,530 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市天长天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 23:23:19,309 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:23:19,310 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人在晴天中等湿度环境下如何保养'}
+2026-03-23 23:23:21,340 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:23:22,964 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:23:22,965 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 参考资料中未提及扫地机器人在晴天中等湿度环境下的具体保养方法。
+2026-03-23 23:23:29,112 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:23:29,113 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-03-23 23:23:31,544 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:23:34,138 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:23:34,138 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空集尘盒，擦拭传感器和充电触点，检查并清理滤网，确保轮子无异物卡住。
+2026-03-23 23:23:54,693 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-23 23:23:54,693 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我当前位置的天气下，应该如何保养机器人
+2026-03-23 23:23:58,801 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-23 23:23:58,801 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-23 23:23:58,801 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-23 23:23:58,835 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-23 23:23:58,836 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 杭州
+2026-03-23 23:24:03,143 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-23 23:24:03,143 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'city': '杭州'}
+2026-03-23 23:24:03,144 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-23 23:24:03,669 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-23 23:24:03,669 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市杭州天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近六小时降雨概率极低
+2026-03-23 23:24:07,890 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:24:07,890 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人在晴天中等湿度环境下的保养方法'}
+2026-03-23 23:24:09,661 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:24:10,001 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-23 23:24:10,001 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 参考资料中未提及扫地机器人在晴天中等湿度环境下的具体保养方法。
+2026-03-23 23:24:16,915 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-23 23:24:16,915 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-03-23 23:24:24,441 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-23 23:24:25,659 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有9条信息
+2026-03-23 23:24:25,659 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 扫地机器人日常保养维护方法包括：定期清理尘盒和滤网，避免灰尘堆积影响吸力；检查并清理滚刷和边刷上的缠绕物，如毛发或线头；擦拭传感器和充电触点，确保正常工作；定期检查轮子是否被异物卡住；根据使用频率，适时更换滤网、滚刷等耗材。

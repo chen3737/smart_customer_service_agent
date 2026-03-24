@@ -1,0 +1,70 @@
+2026-03-24 00:01:15,759 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-24 00:01:15,760 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我所在地的天气状况下，如何保养扫地机器人
+2026-03-24 00:01:19,497 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-24 00:01:19,497 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-24 00:01:19,659 - agent - INFO - agent_tools.py:67 - 定位获取成功！位置：滁州市。
+2026-03-24 00:01:19,660 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-24 00:01:19,854 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-24 00:01:19,855 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市：滁州市，代码：341100。
+2026-03-24 00:01:24,087 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-24 00:01:24,087 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'adcode': '341100'}
+2026-03-24 00:01:24,286 - agent - ERROR - middleware.py:23 - [tool monitor]工具：get_weather调用失败，原因：list indices must be integers or slices, not str
+2026-03-24 00:02:44,326 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-24 00:02:44,326 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我所在地的天气状况下，如何保养扫地机器人
+2026-03-24 00:02:50,762 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-24 00:02:50,763 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-24 00:02:50,920 - agent - INFO - agent_tools.py:67 - 定位获取成功！位置：滁州市。
+2026-03-24 00:02:50,921 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-24 00:02:51,115 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-24 00:02:51,116 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市：滁州市，代码：341100。
+2026-03-24 00:02:54,186 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-24 00:02:54,189 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'adcode': '341100'}
+2026-03-24 00:02:54,563 - agent - INFO - agent_tools.py:44 - 城市滁州市的天气获取成功！
+2026-03-24 00:02:54,564 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-24 00:02:54,906 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-24 00:02:54,907 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市滁州市当前天气阴，气温13摄氏度，空气湿度69，风力≤3。
+2026-03-24 00:02:59,066 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:02:59,066 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '中等湿度环境下扫地机器人保养方法'}
+2026-03-24 00:03:06,277 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-24 00:03:06,942 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-24 00:03:06,942 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 在中等湿度环境下，应定期清理扫地机器人的尘盒、滤网和滚刷，保持机身干燥，避免水汽积聚；存放时置于通风处，防止内部元件受潮。
+2026-03-24 00:07:58,280 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-24 00:07:58,280 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 当前我所在地的天气情况下，如何保养扫地机器人
+2026-03-24 00:08:01,364 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-24 00:08:01,365 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-24 00:08:01,530 - agent - INFO - agent_tools.py:67 - 定位获取成功！位置：滁州市。
+2026-03-24 00:08:01,531 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-24 00:08:01,726 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-24 00:08:01,726 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市：滁州市，代码：341100。
+2026-03-24 00:08:04,693 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-24 00:08:04,694 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'adcode': '341100'}
+2026-03-24 00:08:04,892 - agent - INFO - agent_tools.py:44 - 城市滁州市的天气获取成功！
+2026-03-24 00:08:04,892 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-24 00:08:05,236 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-24 00:08:05,237 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市滁州市当前天气阴，气温13摄氏度，空气湿度66，风力≤3。
+2026-03-24 00:08:11,608 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-24 00:08:11,608 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '高湿度环境下扫地机器人保养方法'}
+2026-03-24 00:08:14,137 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-24 00:08:14,982 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-24 00:08:14,983 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 在高湿度环境下，应将扫地机器人存放在干燥通风处，避免电池受潮；定期清理尘盒、滤网和滚刷，防止霉菌滋生；使用后及时擦干机身表面水分，并确保充电座远离潮湿区域。
+2026-03-24 00:12:10,734 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-24 00:12:10,734 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 你能否查看我们之间的对话记录
+2026-03-24 11:14:42,613 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有1条信息
+2026-03-24 11:14:42,613 - agent - INFO - middleware.py:29 - [log_before_model] HumanMessage | 我现在地区的天气情况下，应该如何把保养扫地机器人
+2026-03-24 11:14:49,766 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_user_location
+2026-03-24 11:14:49,767 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{}
+2026-03-24 11:14:50,463 - agent - INFO - agent_tools.py:67 - 定位获取成功！位置：滁州市。
+2026-03-24 11:14:50,464 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_user_location调用成功
+2026-03-24 11:14:50,662 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有3条信息
+2026-03-24 11:14:50,662 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市：滁州市，代码：341100。
+2026-03-24 11:14:57,167 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：get_weather
+2026-03-24 11:14:57,168 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'adcode': '341100'}
+2026-03-24 11:14:58,685 - agent - INFO - agent_tools.py:44 - 城市滁州市的天气获取成功！
+2026-03-24 11:14:58,686 - agent - INFO - middleware.py:18 - [tool monitor]工具：get_weather调用成功
+2026-03-24 11:14:59,031 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有5条信息
+2026-03-24 11:14:59,032 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 城市滁州市当前天气雾，气温12摄氏度，空气湿度78，风力≤3。
+2026-03-24 11:15:05,103 - agent - INFO - middleware.py:14 - [tool monitor]执行工具：rag_summarize
+2026-03-24 11:15:05,103 - agent - INFO - middleware.py:15 - [tool monitor]传入参数：{'query': '高湿度环境下扫地机器人保养方法'}
+2026-03-24 11:15:08,414 - agent - INFO - middleware.py:18 - [tool monitor]工具：rag_summarize调用成功
+2026-03-24 11:15:09,356 - agent - INFO - middleware.py:28 - [log_before_model]即将调用模型，带有7条信息
+2026-03-24 11:15:09,356 - agent - INFO - middleware.py:29 - [log_before_model] ToolMessage | 在高湿度环境下，应将扫地机器人放置在干燥通风处，避免长时间处于潮湿环境中；使用后及时清理尘盒和滤网，并定期检查边刷、滚刷是否受潮发霉；若长期不用，建议取出电池并保持机身干燥。
